@@ -35,8 +35,8 @@ const SITE_CONFIG = {
 
   /* -------------------------------------------------------------- LOADER -- */
   loader: {
-    enabled: true,        // false = skip the thunder intro
-    minDurationMs: 1800   // shortest time the intro stays on screen
+    enabled: true,        // false = skip the loading intro
+    minDurationMs: 1600   // shortest time the intro stays on screen
   },
 
   /* ---------------------------------------------------------------- HERO -- */
