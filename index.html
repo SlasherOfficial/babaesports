@@ -213,7 +213,9 @@
     .role-pill { font-family: var(--font-tech); font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #ff5a5a; background: rgba(239,26,26,.14); border: 1px solid rgba(239,26,26,.38); padding: .2rem .7rem; }
     .player-avatar-box { position: relative; height: 170px; background: radial-gradient(circle at 50% 35%, rgba(239,26,26,.24) 0%, #08090d 75%); border: 1px solid var(--border-subtle); margin-bottom: 1.2rem; display: flex; align-items: center; justify-content: center; overflow: hidden; }
     .player-avatar-box::after { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(0,0,0,.2) 0 1px, transparent 1px 4px); pointer-events: none; z-index: 2; }
-    .player-avatar-box .photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .player-avatar-box.has-photo { height: auto; aspect-ratio: 4 / 5; }
+    .player-avatar-box.has-photo::after { opacity: .35; }
+    .player-avatar-box .photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
     .slot-number { position: absolute; right: .5rem; bottom: -1.4rem; z-index: 1; font-family: var(--font-display); font-weight: 700; font-size: 7.5rem; line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(239,26,26,.35); transition: -webkit-text-stroke-color .3s; }
     .player-card:hover .slot-number { -webkit-text-stroke-color: rgba(239,26,26,.8); }
     .player-avatar-box svg { position: relative; z-index: 1; }
@@ -652,7 +654,7 @@
       $("roster-grid").innerHTML = C.roster.players.map((p, i) => {
         const icons = socialButtons(p.socials, "", p.ign);
         const media = p.photo
-          ? `<img class="photo" src="${esc(p.photo)}" alt="${esc(p.ign)}" loading="lazy" />`
+          ? `<img class="photo" src="${esc(p.photo)}" alt="${esc(p.ign)}" loading="lazy"${p.photoPosition ? ` style="object-position:${esc(p.photoPosition)}"` : ""} />`
           : `<svg width="92" height="92" viewBox="0 0 100 100" aria-hidden="true">
                <circle cx="50" cy="36" r="18" fill="#2a2f42" /><path d="M18 92 C18 68, 82 68, 82 92 Z" fill="#2a2f42" />
                <path d="M36 33 L50 38 L64 33" stroke="#EF1A1A" stroke-width="3" fill="none" /></svg>`;
@@ -663,7 +665,7 @@
                 <span class="division-pill">${esc(p.slotLabel)}</span>
                 <span class="role-pill">${esc(p.role)}</span>
               </div>
-              <div class="player-avatar-box">
+              <div class="player-avatar-box${p.photo ? " has-photo" : ""}">
                 ${media}
                 <span class="slot-number">0${i + 1}</span>
                 <i class="fa-solid ${esc(p.icon || "fa-user")} player-role-icon"></i>
