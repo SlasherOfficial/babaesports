@@ -100,7 +100,9 @@
     .scroll-progress { position: absolute; left: 0; bottom: -1px; height: 2px; width: 0; background: linear-gradient(90deg, var(--crimson-dark), var(--crimson-bright)); box-shadow: 0 0 10px var(--crimson); }
     .nav-inner { display: flex; align-items: center; justify-content: space-between; height: var(--nav-h); gap: 1rem; }
     .brand-link { display: flex; align-items: center; gap: .85rem; flex-shrink: 0; }
-    .brand-logo-box { width: 46px; height: 46px; background: #fff; border-radius: 8px; padding: 4px; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 20px rgba(239,26,26,.4); transition: transform .25s ease; }
+    .brand-logo-box { width: 46px; height: 46px; background: #0a0b10; border-radius: 50%; padding: 0; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 20px rgba(239,26,26,.4); transition: transform .25s ease; flex-shrink: 0; }
+    .brand-logo-box > svg { width: 70%; height: 70%; }
+    .brand-logo-box > img, .emblem-white-box > img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
     .brand-link:hover .brand-logo-box { transform: scale(1.06) rotate(-3deg); }
     .brand-text { display: flex; flex-direction: column; }
     .brand-name { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; letter-spacing: .06em; line-height: 1.1; color: #fff; }
@@ -155,8 +157,9 @@
     .emblem-card:hover { border-color: var(--crimson); }
     .emblem-card::before { content: ''; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 40%, rgba(255,255,255,.06) 50%, transparent 60%); background-size: 250% 100%; animation: sheen 5s ease-in-out infinite; pointer-events: none; }
     @keyframes sheen { 0% { background-position: 150% 0; } 60%, 100% { background-position: -100% 0; } }
-    .emblem-white-box { position: relative; width: 210px; height: 210px; margin: .9rem auto 1.5rem; background: #fff; border-radius: 18px; padding: 16px; display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 36px rgba(239,26,26,.35); animation: floatY 4.5s ease-in-out infinite; }
-    .emblem-white-box::before { content: ''; position: absolute; inset: -12px; border: 1px dashed rgba(239,26,26,.5); border-radius: 26px; animation: spin 24s linear infinite; }
+    .emblem-white-box { position: relative; width: 210px; height: 210px; margin: .9rem auto 1.5rem; background: #0a0b10; border-radius: 50%; padding: 0; display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 36px rgba(239,26,26,.35); animation: floatY 4.5s ease-in-out infinite; }
+    .emblem-white-box > svg { width: 70%; height: 70%; }
+    .emblem-white-box::before { content: ''; position: absolute; inset: -12px; border: 1px dashed rgba(239,26,26,.5); border-radius: 50%; animation: spin 24s linear infinite; }
     @keyframes floatY { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
     .emblem-title { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; letter-spacing: .08em; color: #fff; }
     .emblem-tag { font-family: var(--font-tech); font-size: .88rem; font-weight: 700; letter-spacing: .34em; color: var(--crimson); margin-top: .2rem; }
@@ -596,7 +599,6 @@
       targets.forEach((box) => {
         const im = new Image();
         im.alt = C.team.name;
-        im.style.cssText = "width:100%; height:100%; object-fit:contain;";
         im.onload = () => { box.innerHTML = ""; box.appendChild(im); };  // crest stays if image fails
         im.src = url;
       });
