@@ -97,7 +97,7 @@ const SITE_CONFIG = {
         slotLabel: "Slot 01",
         role: "In-Game-Leader",
         icon: "fa-crown",
-        photo: "",
+        photo: "./igl.jpg",
         infoLeftLabel: "Focus",  infoLeftValue: "Calls & Entry",
         infoRightLabel: "Mode",  infoRightValue: "BR & CS",
         socials: { facebook: "#", youtube: "", instagram: "" }
@@ -108,7 +108,7 @@ const SITE_CONFIG = {
         slotLabel: "Slot 02",
         role: "Sniper",
         icon: "fa-bullseye",
-        photo: "",
+        photo: "./sniper.jpg",
         infoLeftLabel: "Focus",  infoLeftValue: "Long Range & Cover",
         infoRightLabel: "Mode",  infoRightValue: "BR & CS",
         socials: { facebook: "#", youtube: "", instagram: "" }
