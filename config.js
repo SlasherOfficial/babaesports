@@ -100,7 +100,7 @@ const SITE_CONFIG = {
         photo: "./igl.jpg",
         infoLeftLabel: "Focus",  infoLeftValue: "Calls & Entry",
         infoRightLabel: "Mode",  infoRightValue: "BR & CS",
-        socials: { facebook: "#", youtube: "", instagram: "" }
+        socials: { facebook: "https://www.facebook.com/share/1A7AraWxXT/?mibextid=wwXIfr", youtube: "", instagram: "" }
       },
       {
         ign: "ওরেㅤবাবাㅤ",
@@ -133,7 +133,7 @@ const SITE_CONFIG = {
         photo: "./flanker.jgp",
         infoLeftLabel: "Focus",  infoLeftValue: "Off-Angles & Hold",
         infoRightLabel: "Mode",  infoRightValue: "BR & CS",
-        socials: { facebook: "#", youtube: "", instagram: "" }
+        socials: { facebook: "https://www.facebook.com/share/1Dj14dcBUk/?mibextid=wwXIfr", youtube: "", instagram: "" }
       }
     ]
   },
