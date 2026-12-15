@@ -111,7 +111,7 @@ const SITE_CONFIG = {
         photo: "./sniper.jpg",
         infoLeftLabel: "Focus",  infoLeftValue: "Long Range & Cover",
         infoRightLabel: "Mode",  infoRightValue: "BR & CS",
-        socials: { facebook: "#", youtube: "", instagram: "" }
+        socials: { facebook: "https://www.facebook.com/share/1AH7dLCCUB/", youtube: "", instagram: "" }
       },
       {
         ign: "আমারㅤবাবা ",
@@ -122,7 +122,7 @@ const SITE_CONFIG = {
         photo: "./rusher.jpg",
         infoLeftLabel: "Focus",  infoLeftValue: "Close Combat Push",
         infoRightLabel: "Mode",  infoRightValue: "BR & CS",
-        socials: { facebook: "#", youtube: "", instagram: "" }
+        socials: { facebook: "https://www.facebook.com/share/1C9kiin1zW/?mibextid=wwXIfr", youtube: "", instagram: "" }
       },
       {
         ign: "ব্ল্যাকㅤবাবা",
