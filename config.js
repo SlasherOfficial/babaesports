@@ -119,7 +119,7 @@ const SITE_CONFIG = {
         slotLabel: "Slot 03",
         role: "Rusher",
         icon: "fa-bolt",
-        photo: "",
+        photo: "./rusher.jpg",
         infoLeftLabel: "Focus",  infoLeftValue: "Close Combat Push",
         infoRightLabel: "Mode",  infoRightValue: "BR & CS",
         socials: { facebook: "#", youtube: "", instagram: "" }
@@ -130,7 +130,7 @@ const SITE_CONFIG = {
         slotLabel: "Slot 04",
         role: "Flanker",
         icon: "fa-shield",
-        photo: "",
+        photo: "./flanker.jgp",
         infoLeftLabel: "Focus",  infoLeftValue: "Off-Angles & Hold",
         infoRightLabel: "Mode",  infoRightValue: "BR & CS",
         socials: { facebook: "#", youtube: "", instagram: "" }
